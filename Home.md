@@ -1,1 +1,1 @@
-Welcome to the esp-idf-macos-setup wiki!
+Here you can find general errors and common questions about esp32 development for macOS
