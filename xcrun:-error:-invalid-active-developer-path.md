@@ -1,1 +1,0 @@
-[GitHub Link](https://github.com/espressif/esptool/issues/540#issuecomment-687324586)
